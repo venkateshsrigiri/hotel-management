@@ -31,3 +31,18 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+*.log
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+.idea/
+
+*.iml
+
+# OS files
+.DS_Store
